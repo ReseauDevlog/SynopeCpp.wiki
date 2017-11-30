@@ -1,5 +1,9 @@
 # [Programmation procédurale](Session2016AvrilIdf "wikilink")
 
+* toto
+* titi
+* tata
+
 * [Variables, initialisation, affectation.](TheorieClassiqueVariables "wikilink")
 * [Types prédéfinis.](TheorieClassiqueTypes "wikilink")
 * [Instructions courantes.](TheorieClassiqueInstructions "wikilink")
