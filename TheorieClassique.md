@@ -1,19 +1,13 @@
 # [Programmation procédurale](Session2016AvrilIdf "wikilink")
 
-* toto
-* titi
-* tata
-
 * [Variables, initialisation, affectation.](TheorieClassiqueVariables "wikilink")
 * [Types prédéfinis.](TheorieClassiqueTypes "wikilink")
 * [Instructions courantes.](TheorieClassiqueInstructions "wikilink")
 * [Fonctions.](TheorieClassiqueFonctions "wikilink")  
-*[(questions 1 à 9)](CoefsClassique "wikilink")*
-
+* *[(questions 1 à 9)](CoefsClassique "wikilink")*
 * [Variables et tableaux sur le tas.](TheorieClassiqueNewDelete "wikilink")
 * [Entrées/sorties standards.](ComplementEntreesSortiesStandards "wikilink")  
-*[(questions 10 & 11)](CoefsClassique#a10Cr%C3%A9ationdetableauxdynamiques "wikilink")*
-
+* *[(questions 10 & 11)](CoefsClassique#a10Cr%C3%A9ationdetableauxdynamiques "wikilink")*
 * [Compléments](TheorieClassiqueComplements "wikilink")
 
   
