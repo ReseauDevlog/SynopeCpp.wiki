@@ -1,7 +1,5 @@
 # [TP Coefs : Programmation Procédurale](Session2016AvrilIdf "wikilink")
 
-__TOC__
-
 Tout nombre réel peut être approximé par le rapport entre deux nombres entiers. Pour simplifier les éventuels calculs, on décide que l'entier au dénominateur sera une puissance de deux. En effet, la multiplication ou la division d'un entier par une puissance de deux se réalise simplement en décalant les bits de l'entier vers la gauche ou vers la droite.
 
 On approximera donc tout réel r par une fraction `numerateur`/2^`exposant`^. Plus les valeurs de `numerateur` et `exposant` sont élevées, plus l'approximation peut-être précise. Par exemple, 0.65 peut être approximé successivement par 1/2^1^ (0.5), 3/2^2^ (0.75), 5/2^3^ (0.625), ... On choisira donc les nombres les plus élevés possibles, dans les limites fixés par le système, c'est à dire par le nombre de bits disponibles pour coder ces nombres.
