@@ -60,5 +60,4 @@ Dans ces travaux pratiques, on s'intéresse à l'approximation de coefficients r
   
   
 © *CNRS 2016*  
-*Assemblée et rédigée par David Chamont, cette page est mise à disposition selon les termes de la*  
-*[Licence Creative Commons - Attribution - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions 4.0 International](http://creativecommons.org/licenses/by-nc-sa/4.0/)*
+*Assemblée et rédigée par David Chamont, cette page est mise à disposition selon les termes de la [Licence Creative Commons - Attribution - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions 4.0 International](http://creativecommons.org/licenses/by-nc-sa/4.0/)*
