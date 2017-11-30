@@ -1,9 +1,9 @@
 # [Programmation procédurale](Session2016AvrilIdf "wikilink")
 
-  - [Variables, initialisation, affectation.](TheorieClassiqueVariables "wikilink")  
-  - [Types prédéfinis.](TheorieClassiqueTypes "wikilink")  
-  - [Instructions courantes.](TheorieClassiqueInstructions "wikilink")  
-  - [Fonctions.](TheorieClassiqueFonctions "wikilink")  
+* [Variables, initialisation, affectation.](TheorieClassiqueVariables "wikilink")  
+* [Types prédéfinis.](TheorieClassiqueTypes "wikilink")  
+* [Instructions courantes.](TheorieClassiqueInstructions "wikilink")  
+* [Fonctions.](TheorieClassiqueFonctions "wikilink")  
 *[(questions 1 à 9)](CoefsClassique "wikilink")*
 
   - [Variables et tableaux sur le tas.](TheorieClassiqueNewDelete "wikilink")
