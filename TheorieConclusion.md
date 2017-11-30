@@ -14,7 +14,7 @@ Côté langage, des petits ajouts et améliorations :
   - lambdas constexpr
   - operator. (smart references)
   - génération de comparateurs par défaut (==, \!=, \<, \<=, \>, \>=)
-  - attributs \![fallthrough](fallthrough "wikilink"), \![nodiscard](nodiscard "wikilink"), \![maybe\_unused](maybe_unused "wikilink")
+  - attributs `[[fallthrough]]`, `[[nodiscard]]`, `[[maybe_unused]]`
 
 Côté bibliothèque, du plus lourd :
 
